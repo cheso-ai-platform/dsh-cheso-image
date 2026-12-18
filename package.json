@@ -1,7 +1,7 @@
 {
   "name": "dsh-cheso-image",
   "version": "0.1.1",
-  "description": "Generate and edit images, product visuals, and illustrations with Cheso in DeepSeek Harness.",
+  "description": "Use Cheso in DeepSeek Harness to generate and edit images, product visuals, and illustrations.",
   "exports": {
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json",

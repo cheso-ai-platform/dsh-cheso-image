@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh.md)
 
-Generate and edit images, product visuals, and illustrations with [Cheso](https://cheso.ai). Preview the result in DeepSeek Harness and continue editing in Cheso.
+Use [Cheso](https://cheso.ai) in DeepSeek Harness to generate and edit images, product visuals, and illustrations. Preview the result in DeepSeek Harness and continue editing in Cheso.
 
 ## Installation and usage
 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Cheso Image",
-    "description": "Generate and edit images, product visuals, and illustrations with Cheso in DeepSeek Harness.",
+    "description": "Use Cheso in DeepSeek Harness to generate and edit images, product visuals, and illustrations.",
     "detail": "docs/DETAIL.md"
   }
 }
